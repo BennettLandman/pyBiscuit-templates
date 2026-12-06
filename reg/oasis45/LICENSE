@@ -1,0 +1,21 @@
+pyBiscuit template "oasis45"
+Copyright (c) Vanderbilt University (MASI Lab). Created by Ilwoo Lyu.
+
+This work is licensed under the Creative Commons Attribution-NonCommercial 4.0
+International License (CC BY-NC 4.0).
+Full legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+Summary:         https://creativecommons.org/licenses/by-nc/4.0/
+
+Why non-commercial: the template is derived from OASIS-1 data. The OASIS Data
+Use Agreement limits use of OASIS data to non-commercial academic research, so
+CC BY-NC 4.0 is the most permissive license this derived work can carry.
+
+Attribution required by OASIS (include in any publication or presentation):
+
+  Data were provided by OASIS: Cross-Sectional: Principal Investigators:
+  D. Marcus, R. Buckner, J. Csernansky, J. Morris; P50 AG05681, P01 AG03991,
+  P01 AG026276, R01 AG021910, P20 MH071616, U24 RR021382.
+
+Users must also follow the OASIS Data Use Agreement, including the ban on any
+attempt to identify study participants:
+https://sites.wustl.edu/oasisbrains/home/access/

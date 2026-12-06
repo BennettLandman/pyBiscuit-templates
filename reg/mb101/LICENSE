@@ -1,0 +1,22 @@
+pyBiscuit template "mb101"
+Copyright (c) Vanderbilt University (MASI Lab). Created by Ilwoo Lyu.
+
+This work is licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0).
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:         https://creativecommons.org/licenses/by/4.0/
+
+Source data: Mindboggle-101 (Klein & Tourville, 2012), which mindboggle.info
+releases under CC BY 4.0 (https://mindboggle.info/data.html). The 2012 paper
+announced an earlier CC BY-NC-SA 3.0 license; this template follows the
+current CC BY 4.0 grant.
+
+Attribution: cite
+
+  Klein A, Tourville J. 101 labeled brain images and a consistent human
+  cortical labeling protocol. Front Neurosci 6:171 (2012).
+  https://doi.org/10.3389/fnins.2012.00171
+
+  Lyu I et al. Hierarchical spherical deformation for cortical surface
+  registration. Med Image Anal 57:72-88 (2019).
+  https://doi.org/10.1016/j.media.2019.06.013

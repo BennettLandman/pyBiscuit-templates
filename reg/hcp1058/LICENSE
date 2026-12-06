@@ -1,0 +1,31 @@
+pyBiscuit template "hcp1058"
+Created by Ilwoo Lyu (Vanderbilt University, MASI Lab) from Human Connectome
+Project data.
+
+This template is derived from WU-Minn HCP Open Access data. Under those terms,
+derived data may be redistributed only under the same terms. It is therefore
+distributed under, and its use is governed by, the
+
+  WU-Minn HCP Consortium Open Access Data Use Terms (updated 26 April 2013)
+  https://www.humanconnectome.org/study/hcp-young-adult/document/wu-minn-hcp-consortium-open-access-data-use-terms
+  PDF: https://www.humanconnectome.org/storage/app/media/data_use_terms/DataUseTerms-HCP-Open-Access-26Apr2013.pdf
+
+By downloading or using the files in this folder you agree to those terms.
+In short (the linked terms govern; this summary does not replace them):
+  - do not attempt to identify or contact any HCP participant;
+  - follow your institution's rules for research with human-subject data;
+  - redistribute this template, or anything derived from it, only under these
+    same Data Use Terms;
+  - acknowledge the HCP and cite its methods papers when you present results
+    that used it.
+
+Required acknowledgment:
+
+  Data were provided [in part] by the Human Connectome Project, WU-Minn
+  Consortium (Principal Investigators: David Van Essen and Kamil Ugurbil;
+  1U54MH091657) funded by the 16 NIH Institutes and Centers that support the
+  NIH Blueprint for Neuroscience Research; and by the McDonnell Center for
+  Systems Neuroscience at Washington University.
+
+Check the exact wording against item 5 of the official terms before
+publishing.
